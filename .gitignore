@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+
+# IDE settings
+.idea/
+.vscode/
+
+# Go build artifacts
+bin/
+.cache/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+coverage.out
+
+# Local example credentials
+examples/credentials.json
